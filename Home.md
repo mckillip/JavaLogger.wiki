@@ -1,4 +1,4 @@
-**The JavaLogger wiki**
+# **The JavaLogger wiki**
 
 # Purpose:
 What just happened to our robot?  Who knows?  Actually, if you had the equivalent of a "flight data recorder" you'd be that much better off, since you can look at the time histories and see how the events unfolded to assess cause and effect.
