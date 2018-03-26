@@ -1,0 +1,9 @@
+**The JavaLogger wiki**
+
+# Purpose:
+What just happened to our robot?  Who knows?  Actually, if you had the equivalent of a "flight data recorder" you'd be that much better off, since you can look at the time histories and see how the events unfolded to assess cause and effect.
+Several teams log data on their robot, and 293 should as well.  No one else seemed to care, or think it was a good idea, and so (ultimately) I ended up looking at doing it myself.  An additional motivator, and the reason for finally doing something about adding this capability, was to do an autonomous path planning that merely replied desired trajectories from recorded, tele-operated ones via file read back.  Some searching on the web and Chief Delphi got some sample code that did the logging, and the playback features.
+# Implementation:
+We borrowed code that writes CSV files to the roboRIO filesystem, which is a heck of a lot easier than anticipated.  The code that we found, from Teams 330 (Beachbot330) and 1736 (RobotCasserole) were key to understand file system usage and text output in Java.  RobotCasserole1736 also has, up on their Gitub site, an extremely slick time history CSV file data viewer, called DataViewer2, that can plot columns of CSV data that are annotated with channel name and units, and it works in a WEB BROWSER using Javascript.  Waaaay cool.
+# What's Next:
+We built and tested the logger, locally, and then put code on the surrogate robot and verified both recording and playback of throttle commands.  Next steps are twofold: first is changing the output to include commands and sensors on the robot, as a generic data logger for post-run analysis; second is to complete the autonomous playback feature to have both operator/driver control logging with robot state for autonomous control to desired trajectories.
